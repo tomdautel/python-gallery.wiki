@@ -1,6 +1,8 @@
 In this example, I create categorical data that is stored in a Pandas dataframe.  The data (values) are stored in a single column (although the category is stored in a second column).  For instance, here is a sample of the data created:
 
-<img src="https://github.com/tomdautel/python-gallery/blob/master/Img0001.JPG" width="150">
+<img src="https://github.com/tomdautel/python-gallery/blob/master/Img0001.JPG" width="150"> 
+<br/> 
+<br/> 
 
 Here is the relevant code for creating this data:
 
